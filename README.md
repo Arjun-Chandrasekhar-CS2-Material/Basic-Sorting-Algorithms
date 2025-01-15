@@ -1,13 +1,9 @@
-# Template repository
-
-This is a template from which to create new CS2 assignment repositories. When you create one follow the following checklist:
-
-- [ ] Update the jar attribute in `build.gradle` to use the correct main file, and rename the jar output
-- [ ] Insert the correct jar file name in `run.bash`
+# Basic Sorting Algorithms
+We will be exploring some basic sorting algorithms. These are by no means "basic" in the sense that they are easy to write; rather, they are less efficient than some other sorting algorithms.
 
 ## Code to Write
 
-Fill this in
+Fill in the methods in `BasicSorting.java`. Refer to the textbook for the pseudocode for each sorting algorithm.
 
 ## Unit Testing
 
@@ -20,7 +16,7 @@ gradle test
 
 Sometimes a test won't pass, and you don't understand why. In these situations, it can be helpful to run the code without testing it.
 Perhaps you want to add print statements to the code that output the values of variables for the sake of troubleshooting. There is a
-`main` method inside of the class `CustomStringMain.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
+`main` method inside of the class `BasicSorting.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
 ```
 bash run.bash
 ```
