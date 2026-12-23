@@ -89,13 +89,102 @@ public class BasicSortingTest {
         int[] sortedArray = {1, 2, 3, 4, 5, 6, 7};
         int[] expected = {1, 2, 3, 4, 5, 6, 7};
 
-        BasicSorting.selectionSort(Arrays.copyOf(sortedArray, sortedArray.length));
-        assertArrayEquals(expected, sortedArray);
+        int[] selectionSortArray = Arrays.copyOf(sortedArray, sortedArray.length);
+        BasicSorting.selectionSort(selectionSortArray);
+        assertArrayEquals(expected, selectionSortArray);
 
-        BasicSorting.insertionSort(Arrays.copyOf(sortedArray, sortedArray.length));
-        assertArrayEquals(expected, sortedArray);
+        int[] insertionSortArray = Arrays.copyOf(sortedArray, sortedArray.length);
+        BasicSorting.insertionSort(insertionSortArray);
+        assertArrayEquals(expected, insertionSortArray);
 
-        BasicSorting.shellSort(Arrays.copyOf(sortedArray, sortedArray.length));
-        assertArrayEquals(expected, sortedArray);
+        int[] shellSortArray = Arrays.copyOf(sortedArray, sortedArray.length);
+        BasicSorting.shellSort(shellSortArray);
+        assertArrayEquals(expected, shellSortArray);
+    }
+
+    @Test
+    public void testReverseSortedArrays() {
+        int[] reverseSorted = {7, 6, 5, 4, 3, 2, 1};
+        int[] expected = {1, 2, 3, 4, 5, 6, 7};
+
+        int[] selectionSortArray = Arrays.copyOf(reverseSorted, reverseSorted.length);
+        BasicSorting.selectionSort(selectionSortArray);
+        assertArrayEquals(expected, selectionSortArray);
+
+        int[] insertionSortArray = Arrays.copyOf(reverseSorted, reverseSorted.length);
+        BasicSorting.insertionSort(insertionSortArray);
+        assertArrayEquals(expected, insertionSortArray);
+
+        int[] shellSortArray = Arrays.copyOf(reverseSorted, reverseSorted.length);
+        BasicSorting.shellSort(shellSortArray);
+        assertArrayEquals(expected, shellSortArray);
+    }
+
+    @Test
+    public void testAlmostSortedArrays() {
+        int[] almostSorted = {1, 2, 4, 3, 5, 7, 6};
+        int[] expected = {1, 2, 3, 4, 5, 6, 7};
+
+        int[] selectionSortArray = Arrays.copyOf(almostSorted, almostSorted.length);
+        BasicSorting.selectionSort(selectionSortArray);
+        assertArrayEquals(expected, selectionSortArray);
+
+        int[] insertionSortArray = Arrays.copyOf(almostSorted, almostSorted.length);
+        BasicSorting.insertionSort(insertionSortArray);
+        assertArrayEquals(expected, insertionSortArray);
+
+        int[] shellSortArray = Arrays.copyOf(almostSorted, almostSorted.length);
+        BasicSorting.shellSort(shellSortArray);
+        assertArrayEquals(expected, shellSortArray);
+    }
+
+    @Test
+    public void testTwoAndThreeElementArrays() {
+        int[] twoElements = {2, 1};
+        int[] twoElementsExpected = {1, 2};
+        int[] threeElements = {3, 1, 2};
+        int[] threeElementsExpected = {1, 2, 3};
+
+        int[] selectionSortTwo = Arrays.copyOf(twoElements, twoElements.length);
+        BasicSorting.selectionSort(selectionSortTwo);
+        assertArrayEquals(twoElementsExpected, selectionSortTwo);
+
+        int[] insertionSortTwo = Arrays.copyOf(twoElements, twoElements.length);
+        BasicSorting.insertionSort(insertionSortTwo);
+        assertArrayEquals(twoElementsExpected, insertionSortTwo);
+
+        int[] shellSortTwo = Arrays.copyOf(twoElements, twoElements.length);
+        BasicSorting.shellSort(shellSortTwo);
+        assertArrayEquals(twoElementsExpected, shellSortTwo);
+
+        int[] selectionSortThree = Arrays.copyOf(threeElements, threeElements.length);
+        BasicSorting.selectionSort(selectionSortThree);
+        assertArrayEquals(threeElementsExpected, selectionSortThree);
+
+        int[] insertionSortThree = Arrays.copyOf(threeElements, threeElements.length);
+        BasicSorting.insertionSort(insertionSortThree);
+        assertArrayEquals(threeElementsExpected, insertionSortThree);
+
+        int[] shellSortThree = Arrays.copyOf(threeElements, threeElements.length);
+        BasicSorting.shellSort(shellSortThree);
+        assertArrayEquals(threeElementsExpected, shellSortThree);
+    }
+
+    @Test
+    public void testDuplicatesAndNegativeValues() {
+        int[] values = {4, -2, 4, 0, -2, 1, 4};
+        int[] expected = {-2, -2, 0, 1, 4, 4, 4};
+
+        int[] selectionSortArray = Arrays.copyOf(values, values.length);
+        BasicSorting.selectionSort(selectionSortArray);
+        assertArrayEquals(expected, selectionSortArray);
+
+        int[] insertionSortArray = Arrays.copyOf(values, values.length);
+        BasicSorting.insertionSort(insertionSortArray);
+        assertArrayEquals(expected, insertionSortArray);
+
+        int[] shellSortArray = Arrays.copyOf(values, values.length);
+        BasicSorting.shellSort(shellSortArray);
+        assertArrayEquals(expected, shellSortArray);
     }
 }
