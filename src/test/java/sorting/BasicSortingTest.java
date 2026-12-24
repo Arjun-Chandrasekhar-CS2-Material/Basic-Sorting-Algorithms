@@ -10,6 +10,30 @@ import java.util.Arrays;
 public class BasicSortingTest {
 
     /**
+     * Tests the bubbleSort method with various input cases.
+     */
+    @Test
+    public void testBubbleSort() {
+        int[] arr = {64, 34, 25, 12, 22, 11, 90};
+        int[] expected = {11, 12, 22, 25, 34, 64, 90};
+
+        BasicSorting.bubbleSort(arr);
+        assertArrayEquals(expected, arr);
+
+        int[] singleElement = {1};
+        int[] singleElementExpected = {1};
+
+        BasicSorting.bubbleSort(singleElement);
+        assertArrayEquals(singleElementExpected, singleElement);
+
+        int[] emptyArray = {};
+        int[] emptyExpected = {};
+
+        BasicSorting.bubbleSort(emptyArray);
+        assertArrayEquals(emptyExpected, emptyArray);
+    }
+
+    /**
      * Tests the selectionSort method with various input cases.
      */
     @Test
@@ -89,6 +113,10 @@ public class BasicSortingTest {
         int[] sortedArray = {1, 2, 3, 4, 5, 6, 7};
         int[] expected = {1, 2, 3, 4, 5, 6, 7};
 
+        int[] bubbleSortArray = Arrays.copyOf(sortedArray, sortedArray.length);
+        BasicSorting.bubbleSort(bubbleSortArray);
+        assertArrayEquals(expected, bubbleSortArray);
+
         int[] selectionSortArray = Arrays.copyOf(sortedArray, sortedArray.length);
         BasicSorting.selectionSort(selectionSortArray);
         assertArrayEquals(expected, selectionSortArray);
@@ -107,6 +135,10 @@ public class BasicSortingTest {
         int[] reverseSorted = {7, 6, 5, 4, 3, 2, 1};
         int[] expected = {1, 2, 3, 4, 5, 6, 7};
 
+        int[] bubbleSortArray = Arrays.copyOf(reverseSorted, reverseSorted.length);
+        BasicSorting.bubbleSort(bubbleSortArray);
+        assertArrayEquals(expected, bubbleSortArray);
+
         int[] selectionSortArray = Arrays.copyOf(reverseSorted, reverseSorted.length);
         BasicSorting.selectionSort(selectionSortArray);
         assertArrayEquals(expected, selectionSortArray);
@@ -124,6 +156,10 @@ public class BasicSortingTest {
     public void testAlmostSortedArrays() {
         int[] almostSorted = {1, 2, 4, 3, 5, 7, 6};
         int[] expected = {1, 2, 3, 4, 5, 6, 7};
+
+        int[] bubbleSortArray = Arrays.copyOf(almostSorted, almostSorted.length);
+        BasicSorting.bubbleSort(bubbleSortArray);
+        assertArrayEquals(expected, bubbleSortArray);
 
         int[] selectionSortArray = Arrays.copyOf(almostSorted, almostSorted.length);
         BasicSorting.selectionSort(selectionSortArray);
@@ -145,6 +181,10 @@ public class BasicSortingTest {
         int[] threeElements = {3, 1, 2};
         int[] threeElementsExpected = {1, 2, 3};
 
+        int[] bubbleSortTwo = Arrays.copyOf(twoElements, twoElements.length);
+        BasicSorting.bubbleSort(bubbleSortTwo);
+        assertArrayEquals(twoElementsExpected, bubbleSortTwo);
+
         int[] selectionSortTwo = Arrays.copyOf(twoElements, twoElements.length);
         BasicSorting.selectionSort(selectionSortTwo);
         assertArrayEquals(twoElementsExpected, selectionSortTwo);
@@ -156,6 +196,10 @@ public class BasicSortingTest {
         int[] shellSortTwo = Arrays.copyOf(twoElements, twoElements.length);
         BasicSorting.shellSort(shellSortTwo);
         assertArrayEquals(twoElementsExpected, shellSortTwo);
+
+        int[] bubbleSortThree = Arrays.copyOf(threeElements, threeElements.length);
+        BasicSorting.bubbleSort(bubbleSortThree);
+        assertArrayEquals(threeElementsExpected, bubbleSortThree);
 
         int[] selectionSortThree = Arrays.copyOf(threeElements, threeElements.length);
         BasicSorting.selectionSort(selectionSortThree);
@@ -174,6 +218,10 @@ public class BasicSortingTest {
     public void testDuplicatesAndNegativeValues() {
         int[] values = {4, -2, 4, 0, -2, 1, 4};
         int[] expected = {-2, -2, 0, 1, 4, 4, 4};
+
+        int[] bubbleSortArray = Arrays.copyOf(values, values.length);
+        BasicSorting.bubbleSort(bubbleSortArray);
+        assertArrayEquals(expected, bubbleSortArray);
 
         int[] selectionSortArray = Arrays.copyOf(values, values.length);
         BasicSorting.selectionSort(selectionSortArray);
