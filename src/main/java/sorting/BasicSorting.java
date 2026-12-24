@@ -6,6 +6,15 @@ package sorting;
 public class BasicSorting {
 
     /**
+     * Sorts the input array using the bubble sort algorithm.
+     *
+     * @param arr the array to be sorted
+     */
+    public static void bubbleSort(int[] arr) {
+        // TODO: Implement bubble sort algorithm
+    }
+
+    /**
      * Sorts the input array using the selection sort algorithm.
      *
      * @param arr the array to be sorted
@@ -45,6 +54,7 @@ public class BasicSorting {
         printArray(sampleArray);
 
         // TODO: Uncomment and test each sorting algorithm after implementation
+        // bubbleSort(sampleArray);
         // selectionSort(sampleArray);
         // insertionSort(sampleArray);
         // shellSort(sampleArray);
